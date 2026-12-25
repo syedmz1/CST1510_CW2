@@ -1,0 +1,12 @@
+URGENT SUBMISSION CHECKLIST
+
+1. Extract CST1510_CW2_COMPLETE.zip on your Mac.
+2. Open the CST1510_CW2 folder and double-click RUN_ON_MAC.command. If macOS blocks it, right-click the file and choose Open. This sets up the virtual environment, installs requirements, attempts the API download and starts Streamlit.
+3. Register a test account, log in, open each sidebar page, and test Create, Update and Delete in Manage Notes.
+4. From the project folder, run `python -m pytest -q` in the same activated environment. Do not report the tests as passed unless they actually pass on your computer.
+5. Write your own technical report using the official Project Report Template from Moodle. REPORT_GUIDE.md contains section prompts and suggested word allocations; it is not the report.
+6. Record the compulsory 9–11 minute video yourself with face and voice visible throughout. VIDEO_GUIDE.md follows the timing in the brief.
+7. Publish the project to your own GitHub repository. No earlier .git history was present in the uploaded ZIP, so none has been fabricated.
+8. Submit the GitHub URL, report, video and README/required project material on Moodle as specified by your module team.
+
+IMPORTANT: AI integration is optional and will not work until you supply your own API key. Do not share or upload the real key. Deployment is an extension, not a reason to miss the compulsory items.

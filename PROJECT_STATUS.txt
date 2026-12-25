@@ -1,0 +1,5 @@
+This folder was assembled from the student's uploaded Weeks 8-9 coursework source files and the coursework brief.
+The original Week 8 data source (disease.sh COVID-19 country API) and bcrypt authentication topic have been retained.
+The Week 10-12 application structure has been implemented as a coherent continuation for coursework support.
+Before submission, the student must personally run the application and tests, verify the live API, review every code file, write the technical report using the official Moodle template, record the compulsory face-and-voice video, and upload the project to their own GitHub repository.
+No prior Git commit history or deployment has been fabricated.
